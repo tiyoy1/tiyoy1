@@ -5,7 +5,7 @@
 
 - 🔭 I’m currently working on [Expense Tracker](https://github.com/tiyoy1/expense-tracker-go)
 
-- 🌱 I’m currently learning **Laravel**
+- 🌱 I’m currently learning **Go Language**
 
 - 📝 I regularly write articles on [https://mhswr-reflection.blogspot.com](https://mhswr-reflection.blogspot.com)
 
