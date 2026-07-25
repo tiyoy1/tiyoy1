@@ -3,7 +3,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=tiyoy1" alt="tiyoy1" /></a> </p>
 
-- 🔭 I’m currently working on [Aracorp POS](https://github.com/tiyoy1/aracorp-pos)
+- 🔭 I’m currently working on [Expense Tracker](https://github.com/tiyoy1/expense-tracker-go)
 
 - 🌱 I’m currently learning **Laravel**
 
