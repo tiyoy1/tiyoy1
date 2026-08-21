@@ -3,7 +3,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=tiyoy1" alt="tiyoy1" /></a> </p>
 
-- 🔭 I’m currently working on [Expense Tracker](https://github.com/tiyoy1/expense-tracker-go)
+- 🔭 I’m currently working on [Workcozy](https://github.com/tiyoy1/workcozy-multi-tenant)
 
 - 🌱 I’m currently learning **Go Language**
 
